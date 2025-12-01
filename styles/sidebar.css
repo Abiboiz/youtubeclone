@@ -1,0 +1,27 @@
+.sidebar{
+    background-color: white;
+    position: fixed;
+    width: 80px;
+    top: 55px;
+    bottom: 0;
+    left: 0;
+}
+
+.links{
+height: 74px;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+cursor: pointer;
+}
+.links:hover{
+    background-color: rgb(235, 235, 235);
+}
+
+.links img{
+    height: 24px;
+}
+.links div{
+    font-size: 10px;
+}

@@ -1,0 +1,12 @@
+ body{
+  background-color: rgb(243,239,239);
+  padding-top: 70px;
+  padding-left: 85px;
+  z-index: 100;
+ }
+ 
+ p{
+            margin: 0;
+            font-family: "Roboto",arial;
+        }
+      
